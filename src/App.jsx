@@ -9,11 +9,14 @@ function App() {
 
   const gridStyle = {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))',
-    gap: '20px',
-    padding: '20px',
+    // Force exactly 2 columns. 
+    // This makes the videos 50% of the screen width (Much bigger!)
+    gridTemplateColumns: '1fr 1fr 1fr',
+    gap: '8px',        // Reduced gap to save space
+    padding: '8px',    // Reduced padding so videos go edge-to-edge
     backgroundColor: '#1a1a1a',
-    minHeight: '10vh',
+    minHeight: '100vh',
+    alignContent: 'start', // Keeps them at the top
     fontFamily: 'system-ui, sans-serif'
   };
 
