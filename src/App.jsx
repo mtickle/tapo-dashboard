@@ -4,7 +4,7 @@ function App() {
   const cameras = [
     { id: 'frontyard', label: 'Front Door' },
     { id: 'driveway', label: 'Driveway' },
-    { id: 'garage', label: 'Garage' },
+    { id: 'backyard', label: 'Backyard' },
   ];
 
   const gridStyle = {
