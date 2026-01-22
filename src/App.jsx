@@ -2,9 +2,9 @@ import CameraFeed from './CameraFeed';
 
 function App() {
   const cameras = [
-    { id: 'frontyard', label: 'Front Door' },
+    { id: 'frontyard', label: 'Front' },
     { id: 'driveway', label: 'Driveway' },
-    { id: 'backyard', label: 'Backyard' },
+    { id: 'backyard', label: 'Back' },
   ];
 
   const gridStyle = {
