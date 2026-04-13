@@ -3,9 +3,9 @@ import CameraFeed from './CameraFeed';
 function App() {
   // Update the IDs to match the new "_sub" routes in go2rtc.yaml
   const cameras = [
-    { id: 'frontyard_sub', label: 'Front' },
-    { id: 'driveway_sub', label: 'Driveway' },
-    { id: 'backyard_sub', label: 'Back' },
+    { id: 'frontyard', label: 'Front' },
+    { id: 'driveway', label: 'Driveway' },
+    { id: 'backyard', label: 'Back' },
   ];
 
   const gridStyle = {
